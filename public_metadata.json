@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-03-03T08:09:11Z",
+  "jurisdictions": [
+    {
+      "code": "DE",
+      "name": "Germany",
+      "type": "country",
+      "currencyCode": "EUR",
+      "measurementSystem": "metric",
+      "weekStart": "Monday",
+      "rtl": false,
+      "dateFormat": "DD.MM.YYYY",
+      "numberFormat": "1.234,56",
+      "currencyDecimalPlaces": 2
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "type": "country",
+      "currencyCode": "USD",
+      "measurementSystem": "imperial",
+      "weekStart": "Sunday",
+      "rtl": false,
+      "dateFormat": "MM/DD/YYYY",
+      "numberFormat": "1,234.56",
+      "currencyDecimalPlaces": 2
+    }
+  ]
+}
